@@ -1,0 +1,20 @@
+{
+  "captured_at": "2026-12-11T08:06:00Z",
+  "note": "Real responses captured live from https://plucklive.com on 2026-12-11 with a free 30-day evaluation key (10 calls/day, header x-pluck-key). No calls were mocked or edited.",
+  "score_tiktok_hook": {
+    "status": 200,
+    "text": "{\"score\":2.19,\"verdict\":\"strong\",\"probabilities\":{\"0\":0.03316201502828631,\"1\":0.1427451307706785,\"2\":0.4275056051503926,\"3\":0.3965872490506425},\"engine\":\"gemini-decision-1\",\"latencyMs\":263,\"x402Endpoint\":\"https://plucklive.com/api/x402/score-hook\",\"proPassUrl\":\"https://plucklive.com/api/billing/instant?plan=pass\"}"
+  },
+  "audit_seo_geo_meta": {
+    "status": 200,
+    "text": "{\"url\":\"https://plucklive.com/\",\"seoGeoScore\":76,\"grade\":\"B\",\"title\":{\"text\":\"Pluck | TikTok Shop Compliance Guard & 23 Ecommerce APIs\",\"length\":56,\"ok\":true},\"description\":{\"text\":\"Fix TikTok Shop US post-Dec 8 AHR violations, 31-day settlement holds, and SPS drops. Free 25-SKU Shopify scanner, Seller Center Appeal #1 & #2 generator, Chrome extension, and 23 x402/MCP APIs.\",\"length\":194,\"ok\":false},\"canonical\":null,\"h1Count\":1,\"hasViewport\":true,\"hasOpenGraph\":true,\"hasTwitterCard\":true,\"jsonLdTypes\":[\"SoftwareApplication\",\"Offer\"],\"hasLlmsTxt\":true,\"robotsTxtFound\":true,\"aiCrawlersBlocked\":[],\"fixes\":[\"Set meta description to 90-170 chars (currently 194).\",\"Add <link rel=\\\"canonical\\\"> to consolidate ranking signals.\"],\"latencyMs\":231,\"x402Endpoint\":\"https://plucklive.com/api/x402/seo-meta-audit\"}"
+  },
+  "extract_url_markdown": {
+    "status": 200,
+    "text": "{\"url\":\"https://example.com/\",\"title\":\"Example Domain\",\"description\":\"\",\"canonical\":null,\"price\":null,\"currency\":null,\"headings\":[],\"markdown\":\"Example Domain \\n \\nThis domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.\",\"links\":[],\"jsonLdTypes\":[],\"wordCount\":27,\"latencyMs\":37,\"x402Endpoint\":\"https://plucklive.com/api/x402/url-markdown\"}"
+  },
+  "detect_store_tech_stack": {
+    "status": 200,
+    "text": "{\"url\":\"https://allbirds.com/\",\"hostname\":\"allbirds.com\",\"platform\":\"Shopify\",\"payments\":[\"Apple Pay\"],\"pixelsAndAnalytics\":[\"Google Tag Manager\",\"Hotjar / Clarity\"],\"marketingAndCommerceApps\":[\"Yotpo\",\"Attentive SMS\"],\"hasLiveShoppingWidget\":false,\"currency\":\"USD\",\"title\":\"The World’s Most Comfortable Shoes\",\"latencyMs\":356,\"x402Endpoint\":\"https://plucklive.com/api/x402/store-tech-stack\"}"
+  }
+}

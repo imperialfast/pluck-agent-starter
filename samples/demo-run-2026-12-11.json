@@ -1,0 +1,106 @@
+{
+  "score_tiktok_hook": {
+    "status": 200,
+    "text": "{\"score\":1.97,\"verdict\":\"strong\",\"probabilities\":{\"0\":0.06248341406361649,\"1\":0.20429341917538119,\"2\":0.43026274799861003,\"3\":0.3029604187623923},\"engine\":\"gemini-decision-1\",\"latencyMs\":253,\"x402Endpoint\":\"https://plucklive.com/api/x402/score-hook\",\"proPassUrl\":\"https://plucklive.com/api/billing/instant?plan=pass\"}",
+    "json": {
+      "score": 1.97,
+      "verdict": "strong",
+      "probabilities": {
+        "0": 0.06248341406361649,
+        "1": 0.20429341917538119,
+        "2": 0.43026274799861003,
+        "3": 0.3029604187623923
+      },
+      "engine": "gemini-decision-1",
+      "latencyMs": 253,
+      "x402Endpoint": "https://plucklive.com/api/x402/score-hook",
+      "proPassUrl": "https://plucklive.com/api/billing/instant?plan=pass"
+    }
+  },
+  "audit_seo_geo_meta": {
+    "status": 200,
+    "text": "{\"url\":\"https://plucklive.com/\",\"seoGeoScore\":76,\"grade\":\"B\",\"title\":{\"text\":\"Pluck | TikTok Shop Compliance Guard & 23 Ecommerce APIs\",\"length\":56,\"ok\":true},\"description\":{\"text\":\"Fix TikTok Shop US post-Dec 8 AHR violations, 31-day settlement holds, and SPS drops. Free 25-SKU Shopify scanner, Seller Center Appeal #1 & #2 generator, Chrome extension, and 23 x402/MCP APIs.\",\"length\":194,\"ok\":false},\"canonical\":null,\"h1Count\":1,\"hasViewport\":true,\"hasOpenGraph\":true,\"hasTwitterCard\":true,\"jsonLdTypes\":[\"SoftwareApplication\",\"Offer\"],\"hasLlmsTxt\":true,\"robotsTxtFound\":true,\"aiCrawlersBlocked\":[],\"fixes\":[\"Set meta description to 90-170 chars (currently 194).\",\"Add <link rel=\\\"canonical\\\"> to consolidate ranking signals.\"],\"latencyMs\":103,\"x402Endpoint\":\"https://plucklive.com/api/x402/seo-meta-audit\"}",
+    "json": {
+      "url": "https://plucklive.com/",
+      "seoGeoScore": 76,
+      "grade": "B",
+      "title": {
+        "text": "Pluck | TikTok Shop Compliance Guard & 23 Ecommerce APIs",
+        "length": 56,
+        "ok": true
+      },
+      "description": {
+        "text": "Fix TikTok Shop US post-Dec 8 AHR violations, 31-day settlement holds, and SPS drops. Free 25-SKU Shopify scanner, Seller Center Appeal #1 & #2 generator, Chrome extension, and 23 x402/MCP APIs.",
+        "length": 194,
+        "ok": false
+      },
+      "canonical": null,
+      "h1Count": 1,
+      "hasViewport": true,
+      "hasOpenGraph": true,
+      "hasTwitterCard": true,
+      "jsonLdTypes": [
+        "SoftwareApplication",
+        "Offer"
+      ],
+      "hasLlmsTxt": true,
+      "robotsTxtFound": true,
+      "aiCrawlersBlocked": [],
+      "fixes": [
+        "Set meta description to 90-170 chars (currently 194).",
+        "Add <link rel=\"canonical\"> to consolidate ranking signals."
+      ],
+      "latencyMs": 103,
+      "x402Endpoint": "https://plucklive.com/api/x402/seo-meta-audit"
+    }
+  },
+  "extract_url_markdown": {
+    "status": 200,
+    "text": "{\"url\":\"https://example.com/\",\"title\":\"Example Domain\",\"description\":\"\",\"canonical\":null,\"price\":null,\"currency\":null,\"headings\":[],\"markdown\":\"Example Domain \\n \\nThis domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.\",\"links\":[],\"jsonLdTypes\":[],\"wordCount\":27,\"latencyMs\":37,\"x402Endpoint\":\"https://plucklive.com/api/x402/url-markdown\"}",
+    "json": {
+      "url": "https://example.com/",
+      "title": "Example Domain",
+      "description": "",
+      "canonical": null,
+      "price": null,
+      "currency": null,
+      "headings": [],
+      "markdown": "Example Domain \n \nThis domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.",
+      "links": [],
+      "jsonLdTypes": [],
+      "wordCount": 27,
+      "latencyMs": 37,
+      "x402Endpoint": "https://plucklive.com/api/x402/url-markdown"
+    }
+  },
+  "detect_store_tech_stack": {
+    "status": 200,
+    "text": "{\"url\":\"https://allbirds.com/\",\"hostname\":\"allbirds.com\",\"platform\":\"Shopify\",\"payments\":[\"Apple Pay\"],\"pixelsAndAnalytics\":[\"Google Tag Manager\",\"Hotjar / Clarity\"],\"marketingAndCommerceApps\":[\"Yotpo\",\"Attentive SMS\"],\"hasLiveShoppingWidget\":false,\"currency\":\"USD\",\"title\":\"The World’s Most Comfortable Shoes\",\"latencyMs\":448,\"x402Endpoint\":\"https://plucklive.com/api/x402/store-tech-stack\"}",
+    "json": {
+      "url": "https://allbirds.com/",
+      "hostname": "allbirds.com",
+      "platform": "Shopify",
+      "payments": [
+        "Apple Pay"
+      ],
+      "pixelsAndAnalytics": [
+        "Google Tag Manager",
+        "Hotjar / Clarity"
+      ],
+      "marketingAndCommerceApps": [
+        "Yotpo",
+        "Attentive SMS"
+      ],
+      "hasLiveShoppingWidget": false,
+      "currency": "USD",
+      "title": "The World’s Most Comfortable Shoes",
+      "latencyMs": 448,
+      "x402Endpoint": "https://plucklive.com/api/x402/store-tech-stack"
+    }
+  },
+  "x402_quote_score_hook": {
+    "status": 402,
+    "paymentRequired": "Payment id=\"tE4ZhIgRGz6MdoT7kM2T3boowDdQY-EgU6fgOWKdxbM\", realm=\"plucklive.com\", method=\"tempo\", intent=\"charge\", request=\"eyJhbW91bnQiOiIxMDAwMCIsImN1cnJlbmN5IjoiMHgyMGMwMDAwMDAwMDAwMDAwMDAwMDAwMDA2YTM3REE1Qzk5Njg3NEJFIiwibWV0aG9kRGV0YWlscyI6eyJjaGFpbklkIjo0MjE3fSwicmVjaXBpZW50IjoiMHhGNmUzMTY2QmY1Mjc1MTgxMzIxNUEwZTJCRjJmOTZCNmY3RGRDMjI4In0\", description=\"Score a 3-second TikTok Shop hook via Google Jev ($0.01 Base USDC)\", expires=\"2026-12-11T08:12:06.954Z\", opaque=\"eyJfbXBwX25vbmNlIjoiWUw0dW0zX19oU0ZjNUdTTFRFVmVYZyJ9\", Payment id=\"hrgS9tAfO6dchxLHMd59iNZ_UrNq8dJ91RPrvVtxzgc\", realm=\"plucklive.com\", method=\"tempo\", intent=\"charge\", request=\"eyJhbW91bnQiOiIxMDAwMCIsImN1cnJlbmN5IjoiMHgyMEMwMDAwMDAwMDAwMDAwMDAwMDAwMDBiOTUzN2QxMWM2MEU4YjUwIiwibWV0aG9kRGV0YWlscyI6eyJjaGFpbklkIjo0MjE3fSwicmVjaXBpZW50IjoiMHhGNmUzMTY2QmY1Mjc1MTgxMzIxNUEwZTJCRjJmOTZCNmY3RGRDMjI4In0\", description=\"Score a 3-second TikTok Shop hook via Google Jev ($0.01 Base USDC)\", expires=\"2026-12-11T08:12:06.955Z\", opaque=\"eyJfbXBwX25vbmNlIjoiMm03bmVmV3JibmVCdHJLRDVQeDFxZyJ9\"",
+    "body": "{\"x402Version\":2,\"error\":\"Payment Required via x402 v2 Base USDC (Coinbase CDP facilitator), Tempo MPP, or x-pluck-key header. Unlock unlimited $5 Pro Pass via POST https://plucklive.com/api/x402/pro-pass (or https://plucklive.com/pricing?plan=pass) | Evaluation key (3 x402 / 10 v1 calls/day): https://plucklive.com/api/keys/free\",\"resource\":{\"url\":\"https://plucklive.com/api/x402/score-hook?hook=Stop%20scrolling\",\"method\":\"GET\",\"description\":\"Score a 3-second TikTok Shop hook via Google Jev ($0.0"
+  }
+}
